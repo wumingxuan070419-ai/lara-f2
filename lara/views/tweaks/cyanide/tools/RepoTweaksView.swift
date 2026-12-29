@@ -133,7 +133,7 @@ struct RepoTweakRow: View {
                 .frame(width: 28)
             VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 6) {
-                    Text(tweak.name)
+                    Text(L(tweak.name))
                         .font(.headline)
                     if update {
                         Text("Update")
@@ -146,7 +146,7 @@ struct RepoTweakRow: View {
                     }
                 }
                 if !tweak.description.isEmpty {
-                    Text(tweak.description)
+                    Text(L(tweak.description))
                         .font(.caption)
                         .foregroundColor(.secondary)
                         .lineLimit(2)
@@ -190,7 +190,7 @@ struct RepoTweakDetailView: View {
                             .font(.title2)
                             .frame(width: 36)
                         VStack(alignment: .leading) {
-                            Text(tweak.name)
+                            Text(L(tweak.name))
                                 .font(.headline)
                             Text("v\(tweak.version.isEmpty ? "1.0" : tweak.version)")
                                 .font(.caption)
@@ -198,7 +198,7 @@ struct RepoTweakDetailView: View {
                         }
                     }
                     if !tweak.description.isEmpty {
-                        Text(tweak.description)
+                        Text(L(tweak.description))
                             .font(.footnote)
                             .foregroundColor(.secondary)
                     }

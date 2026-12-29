@@ -206,8 +206,8 @@ struct PreferenceTweaksView: View {
     @ViewBuilder
     private func tweakLabel(_ tweak: PreferenceTweak) -> some View {
         VStack(alignment: .leading, spacing: 2) {
-            Text(tweak.title)
-            Text(tweak.detail)
+            Text(L(tweak.title))
+            Text(L(tweak.detail))
                 .font(.caption)
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)

@@ -43,7 +43,7 @@ struct InstallerPackageDetailView: View {
                         .font(.title2)
                         .frame(width: 36)
                     VStack(alignment: .leading) {
-                        Text(package.name)
+                        Text(L(package.name))
                             .font(.headline)
                         Text("v\(package.version) • \(package.author)")
                             .font(.caption)

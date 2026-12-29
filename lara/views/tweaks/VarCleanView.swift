@@ -70,7 +70,7 @@ struct VarCleanView: View {
                                 HStack(spacing: 12) {
                                     Text(item.issymlink ? "🔗" : (item.isdir ? "🗂️" : "📄"))
                                     VStack(alignment: .leading, spacing: 2) {
-                                        Text(item.name)
+                                        Text(L(item.name))
                                             .foregroundColor(.primary)
                                         Text(item.path)
                                             .font(.caption)

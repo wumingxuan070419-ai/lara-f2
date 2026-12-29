@@ -96,7 +96,7 @@ struct HiddenSettingsView: View {
                         set: { on in setValue(pref, on: on) }
                     )) {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(pref.title)
+                            Text(L(pref.title))
                             Text(L(pref.detail))
                                 .font(.caption)
                                 .foregroundColor(.secondary)

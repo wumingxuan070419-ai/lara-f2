@@ -264,7 +264,7 @@ struct JSTweakParamControl: View {
             ))
         case .text, .color:
             HStack {
-                Text(param.label)
+                Text(L(param.label))
                 Spacer()
                 TextField(param.defaultValue, text: Binding(
                     get: { values[param.name] ?? param.defaultValue },
@@ -278,7 +278,7 @@ struct JSTweakParamControl: View {
         case .slider:
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
-                    Text(param.label)
+                    Text(L(param.label))
                     Spacer()
                     Text(values[param.name] ?? param.defaultValue)
                         .foregroundColor(.secondary)
@@ -293,7 +293,7 @@ struct JSTweakParamControl: View {
             }
         case .number:
             HStack {
-                Text(param.label)
+                Text(L(param.label))
                 Spacer()
                 TextField(param.defaultValue, text: Binding(
                     get: { values[param.name] ?? param.defaultValue },

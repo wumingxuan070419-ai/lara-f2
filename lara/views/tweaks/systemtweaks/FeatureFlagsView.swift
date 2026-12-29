@@ -124,7 +124,7 @@ struct FeatureFlagsView: View {
                     DisclosureGroup(isExpanded: expandedBinding(for: entry.domain)) {
                         ForEach(entry.flags, id: \.name) { item in
                             Toggle(isOn: binding(domain: entry.domain, flag: item.name)) {
-                                Text(item.name)
+                                Text(L(item.name))
                                     .font(.system(.body, design: .monospaced))
                                     .lineLimit(2)
                             }

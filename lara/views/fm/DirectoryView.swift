@@ -331,7 +331,7 @@ struct santanderdirview: View {
             }
         }
         .alert(item: $msg) { msg in
-            Alert(title: Text(msg.title), message: Text(msg.text), dismissButton: .default(Text("OK")))
+            Alert(title: Text(L(msg.title)), message: Text(msg.text), dismissButton: .default(Text("OK")))
         }
         .alert("Delete", isPresented: Binding(get: { delitem != nil }, set: { if !$0 { delitem = nil } })) {
             Button("Cancel", role: .cancel) {

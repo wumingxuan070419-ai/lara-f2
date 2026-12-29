@@ -68,7 +68,7 @@ struct InstallerQueueView: View {
             Image(systemName: pkg.symbolName)
                 .frame(width: 26)
             VStack(alignment: .leading) {
-                Text(pkg.name)
+                Text(L(pkg.name))
                     .font(.headline)
                 Text(label)
                     .font(.caption)

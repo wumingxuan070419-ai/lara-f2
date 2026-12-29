@@ -112,7 +112,7 @@ struct CylinderSpringBoardView: View {
                                     (probe.classFound ? "minus.circle" : "xmark.circle"))
                                 .foregroundColor(probe.methodFound ? .green : (probe.classFound ? .orange : .red))
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(probe.label)
+                                Text(L(probe.label))
                                     .font(.system(.caption, design: .monospaced))
                                 Text(probe.methodFound ? "IMP \(probe.imp)" :
                                         (probe.classFound ? "method not found" : "class not found"))

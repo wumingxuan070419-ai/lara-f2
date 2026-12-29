@@ -157,9 +157,9 @@ struct DaemonGroupRow: View {
             Image(systemName: group.symbol)
                 .frame(width: 26)
             VStack(alignment: .leading, spacing: 2) {
-                Text(group.title)
+                Text(L(group.title))
                     .font(.headline)
-                Text(group.summary)
+                Text(L(group.summary))
                     .font(.caption)
                     .foregroundColor(.secondary)
                     .lineLimit(2)

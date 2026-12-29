@@ -105,7 +105,7 @@ private struct InstallerPackageRow: View {
                 .frame(width: 28)
             VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 6) {
-                    Text(package.name)
+                    Text(L(package.name))
                         .font(.headline)
                     if package.isNew {
                         Text("New")

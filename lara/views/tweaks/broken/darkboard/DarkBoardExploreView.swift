@@ -176,7 +176,7 @@ private struct GalleryThemeCard: View {
                             .foregroundStyle(.green)
                     }
                 }
-                Text(theme.description)
+                Text(L(theme.description))
 
                 Button {
                     Task { await onDownload() }

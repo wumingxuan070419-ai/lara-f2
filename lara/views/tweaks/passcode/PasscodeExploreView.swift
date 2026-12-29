@@ -140,7 +140,7 @@ private struct PasscodeGalleryCard: View {
                 }
 
                 if !theme.description.isEmpty {
-                    Text(theme.description)
+                    Text(L(theme.description))
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                 }
